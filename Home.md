@@ -1,3 +1,2 @@
-Welcome to the pi-pool wiki!
+Raspberry PI/Arduino/Python pool control prototype
 
-TBD
